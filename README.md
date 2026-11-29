@@ -4,16 +4,16 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/DC_Comics_logo.svg" alt="DC Logo" width="350" height="auto">
 </p>
 
-## Levi Kamei
+## Jane Doe
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/11138/111381541/8633943-fa1_p0uwiaeyviu.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/12/120284/3213075-jane%20doe%20-%20new%2052.jpg" width="600" height="auto"/>
 </p>
 
-When Levi was 16, he moved to the United States to attend Columbia on a biology scholarship. After college, he got a job with The Prescot Company. They used Levi as a spokesperson to sell a land grab in his hometown in India, disappointing his family and leading to community protests. One such protest is met with government suppression, and Levi’s father is shot by police. In response, his mother performed ancient rites to call upon the spirits to empower Levi’s brother, Jacob. These spirits would forsake Jacob and choose Levi instead.
+While in Arkham Asylum, Waren White bribes his psychiatrist Dr. Anne Carver, into having him transferred to a minimum security prison but unbeknownst to White, Carver is actually Jane Doe. Jane had studied Dr. Carver's mannerisms before she killed the real Dr. Carver. Jane Doe had destroyed all of Dr. Carver's paperwork on her and she agrees to help White on making a transfer in a manner of speaking. As it turns out, Dr. Jeremiah Arkham is aware of Jane's activities so he instructs her to transfer White's sanity to whole new level of insanity. Arkham's vindictive motivation draws from the loss of his pension which was brought on by White's corrupt business practices at his brokerage firm.
 
-**First Appearance:** The Swamp Thing #1 (5/1/2021)
+**First Appearance:** Arkham Asylum: Living Hell #1 (7/1/2003)
 
-[Character Details](https://comicvine.gamespot.com/levi-kamei/4005-167865/)
+[Character Details](https://comicvine.gamespot.com/jane-doe/4005-60576/)
 
 <h2>What is this repository?</h2>
 DC Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different DC character each day. The repository picks a random character daily @ 5am UTC.
