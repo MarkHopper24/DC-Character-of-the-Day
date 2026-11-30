@@ -4,16 +4,16 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/DC_Comics_logo.svg" alt="DC Logo" width="350" height="auto">
 </p>
 
-## Jane Doe
+## Super-Hip
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/12/120284/3213075-jane%20doe%20-%20new%2052.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/3/31666/1886291-superhip_1.jpg" width="600" height="auto"/>
 </p>
 
-While in Arkham Asylum, Waren White bribes his psychiatrist Dr. Anne Carver, into having him transferred to a minimum security prison but unbeknownst to White, Carver is actually Jane Doe. Jane had studied Dr. Carver's mannerisms before she killed the real Dr. Carver. Jane Doe had destroyed all of Dr. Carver's paperwork on her and she agrees to help White on making a transfer in a manner of speaking. As it turns out, Dr. Jeremiah Arkham is aware of Jane's activities so he instructs her to transfer White's sanity to whole new level of insanity. Arkham's vindictive motivation draws from the loss of his pension which was brought on by White's corrupt business practices at his brokerage firm.
+Due to a never show experiment whenever genius teenager Tadwallader Jutefruce loses his temper he first turns green then spins like a tornado and transforms into a hipster who calls himself Super-Hip. Super Hip has the ability to fly, shape shift into anything and has a guitar which can be used to stun anyone with his playing. His only known weakness is the music of Lawrence Whelk, which affects him like kryptonite. While Super Hip he is known for playing obnoxious on those who mistreat him when he is Tadwallader and his uncle Bob Hope.
 
-**First Appearance:** Arkham Asylum: Living Hell #1 (7/1/2003)
+**First Appearance:** The Adventures of Bob Hope #95 (11/30/1965)
 
-[Character Details](https://comicvine.gamespot.com/jane-doe/4005-60576/)
+[Character Details](https://comicvine.gamespot.com/super-hip/4005-18078/)
 
 <h2>What is this repository?</h2>
 DC Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different DC character each day. The repository picks a random character daily @ 5am UTC.
