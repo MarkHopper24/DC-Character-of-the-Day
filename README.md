@@ -4,16 +4,16 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/DC_Comics_logo.svg" alt="DC Logo" width="350" height="auto">
 </p>
 
-## Super-Hip
+## Red Knight
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/3/31666/1886291-superhip_1.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/0/9541/1176818-339706_91487_red_lantern_corps.jpg" width="600" height="auto"/>
 </p>
 
-Due to a never show experiment whenever genius teenager Tadwallader Jutefruce loses his temper he first turns green then spins like a tornado and transforms into a hipster who calls himself Super-Hip. Super Hip has the ability to fly, shape shift into anything and has a guitar which can be used to stun anyone with his playing. His only known weakness is the music of Lawrence Whelk, which affects him like kryptonite. While Super Hip he is known for playing obnoxious on those who mistreat him when he is Tadwallader and his uncle Bob Hope.
+The Red Knight was from Charlton Comics, and later used in DC Comics. He had been the villain of the Dan Garrett, Blue Beetle. Dr. Lewis Coll was an astronaut and physicist who lived in a remote castle where, using his scientific genius, he constructed a rocket capable of reaching the planet Saturn in a matter of hours. Visiting the sixth planet, he carelessly went abroad without the protection of a spacesuit and ends up "the dread methaneammonia poisoning." Returning home, the infection causes him to become murderously misanthropic. His fiance Regina and his friend Dan Garret noted the change in his behavior of Lewis.
 
-**First Appearance:** The Adventures of Bob Hope #95 (11/30/1965)
+**First Appearance:** Blue Beetle #5 (3/1/1965)
 
-[Character Details](https://comicvine.gamespot.com/super-hip/4005-18078/)
+[Character Details](https://comicvine.gamespot.com/red-knight/4005-162163/)
 
 <h2>What is this repository?</h2>
 DC Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different DC character each day. The repository picks a random character daily @ 5am UTC.
