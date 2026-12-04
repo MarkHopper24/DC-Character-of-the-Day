@@ -4,16 +4,16 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/DC_Comics_logo.svg" alt="DC Logo" width="350" height="auto">
 </p>
 
-## Godspeed
+## Wingy Ames
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/11112/111126675/5281602-godspeed.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/0/9541/5246522-a.jpg" width="600" height="auto"/>
 </p>
 
-August Heart seemed like a good cop and man, standing by Barry and ensuring he got the care he needed after Barry was initially struck by lightning. The death of his brother, Jorge, is something he has always used to motivate his actions, using it to inspire his police work and catch other career criminals, similar to the one that supposedly got off scott free for killing Jorge. However, these selfless acts of vengeance quickly turn to selfish acts of revenge, once he was struck by lightning, by an unknown speed force storm.
+Wingy Ames is a hood who works for Proteus. When Creeper came after him, he hid out on an island controlled by the Supreme One. The island was a place for criminals on the lamb to hide. The Creeper however was able to track Mr. Ames down and ended up fighting Supreme One to the death.
 
-**First Appearance:** Flash: Rebirth #1 (8/31/2016)
+**First Appearance:** Beware the Creeper #3 (10/1/1968)
 
-[Character Details](https://comicvine.gamespot.com/godspeed/4005-127544/)
+[Character Details](https://comicvine.gamespot.com/wingy-ames/4005-130208/)
 
 <h2>What is this repository?</h2>
 DC Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different DC character each day. The repository picks a random character daily @ 5am UTC.
