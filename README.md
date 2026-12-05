@@ -4,16 +4,16 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/DC_Comics_logo.svg" alt="DC Logo" width="350" height="auto">
 </p>
 
-## Wingy Ames
+## Prism
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/0/9541/5246522-a.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/1/15659/1765249-prism_bloodlines.jpg" width="600" height="auto"/>
 </p>
 
-Wingy Ames is a hood who works for Proteus. When Creeper came after him, he hid out on an island controlled by the Supreme One. The island was a place for criminals on the lamb to hide. The Creeper however was able to track Mr. Ames down and ended up fighting Supreme One to the death.
+Linus Powell was a childhood prodigy said to have been "born with a prism in his hand" who's time in college was interrupted to work for NASA. He spent a decade refining and condensing the Powell Unified Theory of Light, a theory which proved conclusively the possibility of faster-than-light travel. Powell was awarded the Nobel Peace Prize for this, and used the money to build a laboratory to realize this theory in the center Utah 's Great Salt Lake.
 
-**First Appearance:** Beware the Creeper #3 (10/1/1968)
+**First Appearance:** Eclipso Annual #1 (10/1/1993)
 
-[Character Details](https://comicvine.gamespot.com/wingy-ames/4005-130208/)
+[Character Details](https://comicvine.gamespot.com/prism/4005-75582/)
 
 <h2>What is this repository?</h2>
 DC Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different DC character each day. The repository picks a random character daily @ 5am UTC.
