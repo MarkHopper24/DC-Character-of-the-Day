@@ -4,16 +4,16 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/DC_Comics_logo.svg" alt="DC Logo" width="350" height="auto">
 </p>
 
-## Prism
+## Ms. Hunter
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/1/15659/1765249-prism_bloodlines.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/11112/111123579/5872903-ms%20hunter.jpg" width="600" height="auto"/>
 </p>
 
-Linus Powell was a childhood prodigy said to have been "born with a prism in his hand" who's time in college was interrupted to work for NASA. He spent a decade refining and condensing the Powell Unified Theory of Light, a theory which proved conclusively the possibility of faster-than-light travel. Powell was awarded the Nobel Peace Prize for this, and used the money to build a laboratory to realize this theory in the center Utah 's Great Salt Lake.
+She was a bodyguard to a New Orleans gangster Mr. Lewis Brundage who was brought down by the Hawkman and Hawkgirl. She was responsible for the death of Stewart Frazier's ex-wife Lorraine. During the events in Millennium, she was discovered to be a sleeper agent for the Manhunters.
 
-**First Appearance:** Eclipso Annual #1 (10/1/1993)
+**First Appearance:** Hawkman #13 (8/1/1987)
 
-[Character Details](https://comicvine.gamespot.com/prism/4005-75582/)
+[Character Details](https://comicvine.gamespot.com/ms-hunter/4005-92627/)
 
 <h2>What is this repository?</h2>
 DC Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different DC character each day. The repository picks a random character daily @ 5am UTC.
