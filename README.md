@@ -4,16 +4,16 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/DC_Comics_logo.svg" alt="DC Logo" width="350" height="auto">
 </p>
 
-## Arsenal
+## Tina Sung
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/11112/111123579/5515075-arsenal_dial_h.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/11111/111113340/5182980-5050236578-Justi.jpg" width="600" height="auto"/>
 </p>
 
-Arsenal was created by fan Roger Banham, of Whitehall, North Carolina for the Adventure Comics run of "Dial 'H' For Hero." This run existed on the shoulders of a contest for readers to send in their own creations to be featured in the comic. Arsenal was likely tweaked and made ready for comics by Carmine Infantino and Marv Wolfman. He was introduced as one of the Evil Eight. The name was later reused by DC as an alias for Roy Harper.
+When Batman (3000) learned of a Batman sneaking around delivering Justice he decides to investigate. He encounters the other 'Batman' only to find a suit controlled by a little girl. A fight ensues which ends quickly to reveal the girl as Tina Sung, the original Batman's descendant.
 
-**First Appearance:** Adventure Comics #485 (9/1/1981)
+**First Appearance:** Justice League 3001 #5 (12/31/2015)
 
-[Character Details](https://comicvine.gamespot.com/arsenal/4005-133935/)
+[Character Details](https://comicvine.gamespot.com/tina-sung/4005-123882/)
 
 <h2>What is this repository?</h2>
 DC Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different DC character each day. The repository picks a random character daily @ 5am UTC.
