@@ -4,16 +4,16 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/DC_Comics_logo.svg" alt="DC Logo" width="350" height="auto">
 </p>
 
-## Tina Sung
+## Boomerang Jones
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/11111/111113340/5182980-5050236578-Justi.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/8/84205/3912373-3912316-bluetracer.jpg" width="600" height="auto"/>
 </p>
 
-When Batman (3000) learned of a Batman sneaking around delivering Justice he decides to investigate. He encounters the other 'Batman' only to find a suit controlled by a little girl. A fight ensues which ends quickly to reveal the girl as Tina Sung, the original Batman's descendant.
+"Boomerang" Jones, an Australian soldier who had been given up for death and is now fighting his own private war against the Nazis. When William "Wild Bill" Dunn and his team are attacked by a group of supernatural beings named the M'Bujies who live in a fortress next to a volcano named Ras Dashon. The M'Bujies wound Dunn and kill his teammates. Dunn is rescued by "Boomerang" Jones.
 
-**First Appearance:** Justice League 3001 #5 (12/31/2015)
+**First Appearance:** Military Comics #1 (8/1/1941)
 
-[Character Details](https://comicvine.gamespot.com/tina-sung/4005-123882/)
+[Character Details](https://comicvine.gamespot.com/boomerang-jones/4005-104180/)
 
 <h2>What is this repository?</h2>
 DC Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different DC character each day. The repository picks a random character daily @ 5am UTC.
