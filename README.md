@@ -4,16 +4,16 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/DC_Comics_logo.svg" alt="DC Logo" width="350" height="auto">
 </p>
 
-## Boomerang Jones
+## Yellowjacket
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/8/84205/3912373-3912316-bluetracer.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/0/77/938711-vince_harley_001.png" width="600" height="auto"/>
 </p>
 
-"Boomerang" Jones, an Australian soldier who had been given up for death and is now fighting his own private war against the Nazis. When William "Wild Bill" Dunn and his team are attacked by a group of supernatural beings named the M'Bujies who live in a fortress next to a volcano named Ras Dashon. The M'Bujies wound Dunn and kill his teammates. Dunn is rescued by "Boomerang" Jones.
+Yellowjacket's secret identity is crime writer, Vince Harley. After a group of jewel robbers attempted to kill him by pouring a box of yellowjackets on him, he found that he had gained the ability to control yellowjackets, and used that ability to fight crime.
 
-**First Appearance:** Military Comics #1 (8/1/1941)
+**First Appearance:** Yellowjacket Comics #2 (8/1/1944)
 
-[Character Details](https://comicvine.gamespot.com/boomerang-jones/4005-104180/)
+[Character Details](https://comicvine.gamespot.com/yellowjacket/4005-60016/)
 
 <h2>What is this repository?</h2>
 DC Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different DC character each day. The repository picks a random character daily @ 5am UTC.
