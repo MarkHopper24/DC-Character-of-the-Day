@@ -4,16 +4,16 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/DC_Comics_logo.svg" alt="DC Logo" width="350" height="auto">
 </p>
 
-## Yellowjacket
+## Gabriel
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/0/77/938711-vince_harley_001.png" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/11111/111113340/6171256-ab_02.jpg" width="600" height="auto"/>
 </p>
 
-Yellowjacket's secret identity is crime writer, Vince Harley. After a group of jewel robbers attempted to kill him by pouring a box of yellowjackets on him, he found that he had gained the ability to control yellowjackets, and used that ability to fight crime.
+Abrihim Barrabas was a gladiator who convert to christianism in the begginings of the modern era, when christians wer persecuted in the roman empire. Unknown to him, Abrihim was also a reincarnation of Prince Khufu and manifested wings when he and his friends were condemned todie in the arena. However with his awakened abilities, than Abrihim considered given by God, Abrihim saved them and gained a reputation as gladiator, to disgust of the governor of the province who put him to fight against several teams of gladiators. Abrihim defeated them once and again, growing confident in his abilities more and more until he believed he was angel Gabriel himself and grew in arrogance.
 
-**First Appearance:** Yellowjacket Comics #2 (8/1/1944)
+**First Appearance:** Hawkman #24 (9/1/1995)
 
-[Character Details](https://comicvine.gamespot.com/yellowjacket/4005-60016/)
+[Character Details](https://comicvine.gamespot.com/gabriel/4005-144507/)
 
 <h2>What is this repository?</h2>
 DC Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different DC character each day. The repository picks a random character daily @ 5am UTC.
