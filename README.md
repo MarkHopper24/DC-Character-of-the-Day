@@ -4,16 +4,16 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/DC_Comics_logo.svg" alt="DC Logo" width="350" height="auto">
 </p>
 
-## Gabriel
+## Will von Hammer
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/11111/111113340/6171256-ab_02.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/6/65423/2108547-vonhammer.jpg" width="600" height="auto"/>
 </p>
 
-Abrihim Barrabas was a gladiator who convert to christianism in the begginings of the modern era, when christians wer persecuted in the roman empire. Unknown to him, Abrihim was also a reincarnation of Prince Khufu and manifested wings when he and his friends were condemned todie in the arena. However with his awakened abilities, than Abrihim considered given by God, Abrihim saved them and gained a reputation as gladiator, to disgust of the governor of the province who put him to fight against several teams of gladiators. Abrihim defeated them once and again, growing confident in his abilities more and more until he believed he was angel Gabriel himself and grew in arrogance.
+The son of an American mother and a German father, Will von Hammer was born in Germany and raised in the city of Bonn. His mother was a member of the American military, and the daughter of the American hero Stormy Foster. Little else is known about his early life or family. At some point he took up work as a private investigator in his native Bonn.
 
-**First Appearance:** Hawkman #24 (9/1/1995)
+**First Appearance:** Superman #689 (8/1/2009)
 
-[Character Details](https://comicvine.gamespot.com/gabriel/4005-144507/)
+[Character Details](https://comicvine.gamespot.com/will-von-hammer/4005-80463/)
 
 <h2>What is this repository?</h2>
 DC Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different DC character each day. The repository picks a random character daily @ 5am UTC.
