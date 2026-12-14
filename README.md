@@ -4,16 +4,16 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/DC_Comics_logo.svg" alt="DC Logo" width="350" height="auto">
 </p>
 
-## Will von Hammer
+## Liana Kerzner
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/6/65423/2108547-vonhammer.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/6/66303/1702044-screen_capture.png" width="600" height="auto"/>
 </p>
 
-The son of an American mother and a German father, Will von Hammer was born in Germany and raised in the city of Bonn. His mother was a member of the American military, and the daughter of the American hero Stormy Foster. Little else is known about his early life or family. At some point he took up work as a private investigator in his native Bonn.
+Liana Kerzner was originally hired by Deadshot and Catman of the Secret Six to attempt to cheer up Scandal Savage after her lover, Knockout, was killed. After Scandal was cheered up a bit, Liana was revealed to work at Superior's, a strip club. She later meets Scandal at a supermarket and they double-date with Deadshot and Jeannette. Liana eventually becomes Scandal's new girlfriend. Liana is shown to have a cousin who plays bass in a band.
 
-**First Appearance:** Superman #689 (8/1/2009)
+**First Appearance:** Secret Six #1 (11/1/2008)
 
-[Character Details](https://comicvine.gamespot.com/will-von-hammer/4005-80463/)
+[Character Details](https://comicvine.gamespot.com/liana-kerzner/4005-61251/)
 
 <h2>What is this repository?</h2>
 DC Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different DC character each day. The repository picks a random character daily @ 5am UTC.
