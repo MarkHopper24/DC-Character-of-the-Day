@@ -4,16 +4,16 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/DC_Comics_logo.svg" alt="DC Logo" width="350" height="auto">
 </p>
 
-## Andre Blanc-Dumont
+## Lady White
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/0/8190/351383-21891-andre-blanc-dumont.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/12/124259/9664544-rco011_1739946235.jpg" width="600" height="auto"/>
 </p>
 
-Working as a soldier of fortune in late 1930's France, Andre became a leading force in the French Resistance when the invading Nazis captured the French capital of Paris. As a pilot in the resistance he conducted air raids over the German occupied country of Tunisia. During of World War II Andre met Janos Prohaska who invited him into the Blackhawk Squadron. He became second in command to the Blackhawks and was often co-pilot to Janos Prohaska as well as his closest friend. Andre fought with them against the Nazis through the remainder of the war.
+Lady White was Hollywood's brightest star, no one could keep their eyes off of her. She was also a singer and painter. So her talent and success were unquestionable. There was a hidden part of her though, she's a vampire. Since all the men wanted her, she would easily feed on them but rarely would let some walk out of the bedroom alive. Vampires are cursed to forever walk the earth, however she was able to escape that fate. It cost her a lot but she was able to attain an eternal rest. Until Brother Night brought her back from her grave.
 
-**First Appearance:** Military Comics #3 (10/1/1941)
+**First Appearance:** Zatanna #1 (4/1/2025)
 
-[Character Details](https://comicvine.gamespot.com/andre-blanc-dumont/4005-29507/)
+[Character Details](https://comicvine.gamespot.com/lady-white/4005-194326/)
 
 <h2>What is this repository?</h2>
 DC Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different DC character each day. The repository picks a random character daily @ 5am UTC.
