@@ -4,16 +4,16 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/DC_Comics_logo.svg" alt="DC Logo" width="350" height="auto">
 </p>
 
-## Liana Kerzner
+## Andre Blanc-Dumont
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/6/66303/1702044-screen_capture.png" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/0/8190/351383-21891-andre-blanc-dumont.jpg" width="600" height="auto"/>
 </p>
 
-Liana Kerzner was originally hired by Deadshot and Catman of the Secret Six to attempt to cheer up Scandal Savage after her lover, Knockout, was killed. After Scandal was cheered up a bit, Liana was revealed to work at Superior's, a strip club. She later meets Scandal at a supermarket and they double-date with Deadshot and Jeannette. Liana eventually becomes Scandal's new girlfriend. Liana is shown to have a cousin who plays bass in a band.
+Working as a soldier of fortune in late 1930's France, Andre became a leading force in the French Resistance when the invading Nazis captured the French capital of Paris. As a pilot in the resistance he conducted air raids over the German occupied country of Tunisia. During of World War II Andre met Janos Prohaska who invited him into the Blackhawk Squadron. He became second in command to the Blackhawks and was often co-pilot to Janos Prohaska as well as his closest friend. Andre fought with them against the Nazis through the remainder of the war.
 
-**First Appearance:** Secret Six #1 (11/1/2008)
+**First Appearance:** Military Comics #3 (10/1/1941)
 
-[Character Details](https://comicvine.gamespot.com/liana-kerzner/4005-61251/)
+[Character Details](https://comicvine.gamespot.com/andre-blanc-dumont/4005-29507/)
 
 <h2>What is this repository?</h2>
 DC Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different DC character each day. The repository picks a random character daily @ 5am UTC.
