@@ -4,16 +4,16 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/DC_Comics_logo.svg" alt="DC Logo" width="350" height="auto">
 </p>
 
-## Lady White
+## Benny Johannsen
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/12/124259/9664544-rco011_1739946235.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/0/9541/2224486-12.jpg" width="600" height="auto"/>
 </p>
 
-Lady White was Hollywood's brightest star, no one could keep their eyes off of her. She was also a singer and painter. So her talent and success were unquestionable. There was a hidden part of her though, she's a vampire. Since all the men wanted her, she would easily feed on them but rarely would let some walk out of the bedroom alive. Vampires are cursed to forever walk the earth, however she was able to escape that fate. It cost her a lot but she was able to attain an eternal rest. Until Brother Night brought her back from her grave.
+Benny Johannsen kept the books for the Imperioli Syndicate. He made sure certain funds remained secret. After a while though he cooked the books for himself and gave himself a big pay-raise. He then hid the real books on microfiche and hid it in his daughter's teddy bear.
 
-**First Appearance:** Zatanna #1 (4/1/2025)
+**First Appearance:** Batgirl #3 (6/1/2000)
 
-[Character Details](https://comicvine.gamespot.com/lady-white/4005-194326/)
+[Character Details](https://comicvine.gamespot.com/benny-johannsen/4005-82794/)
 
 <h2>What is this repository?</h2>
 DC Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different DC character each day. The repository picks a random character daily @ 5am UTC.
