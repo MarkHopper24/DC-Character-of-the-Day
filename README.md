@@ -4,16 +4,16 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/DC_Comics_logo.svg" alt="DC Logo" width="350" height="auto">
 </p>
 
-## Frank Sharp
+## Nicodemus
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/6/69462/4786575-batman%20-%20legends%20of%20the%20dark%20knight%20169%20%282003%29%20%28digital-empire%29%20015.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/3/34588/736961-nicodemus01.jpg" width="600" height="auto"/>
 </p>
 
-When Frank was born to his parents Emily and Jack it was obvious that he was special. He was born with a very disfigured face. Then later he developed a strange ability. If Frank shook hands with someone he could give them a command and they would obey without question. This power never worked on his parents.
+Dr. Buckley, was once a psychiatrist who specialized as an expert witness for criminal defendants. His testimonies would give the defense probable cause to have their clients released and put back onto the streets but now Buckley will face Nicodemus' judgment. Nicodemus retells the tragedy of Bruce Wayne and explains how Gotham's unrelenting nature gave birth to Batman. Nicodemus explains that Bruce tried to love Gotham for what it was even though its criminal element took away his parents but Gotham kept letting Bruce down when more and more people suffered the same way he did.
 
-**First Appearance:** Batman: Legends of the Dark Knight #169 (9/1/2003)
+**First Appearance:** Batman #601 (5/1/2002)
 
-[Character Details](https://comicvine.gamespot.com/frank-sharp/4005-98843/)
+[Character Details](https://comicvine.gamespot.com/nicodemus/4005-10513/)
 
 <h2>What is this repository?</h2>
 DC Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different DC character each day. The repository picks a random character daily @ 5am UTC.
