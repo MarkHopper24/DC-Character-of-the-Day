@@ -4,16 +4,16 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/DC_Comics_logo.svg" alt="DC Logo" width="350" height="auto">
 </p>
 
-## Nicodemus
+## Mother Birdie
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/3/34588/736961-nicodemus01.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/1/15776/1622846-birdie.jpg" width="600" height="auto"/>
 </p>
 
-Dr. Buckley, was once a psychiatrist who specialized as an expert witness for criminal defendants. His testimonies would give the defense probable cause to have their clients released and put back onto the streets but now Buckley will face Nicodemus' judgment. Nicodemus retells the tragedy of Bruce Wayne and explains how Gotham's unrelenting nature gave birth to Batman. Nicodemus explains that Bruce tried to love Gotham for what it was even though its criminal element took away his parents but Gotham kept letting Bruce down when more and more people suffered the same way he did.
+When Fabletown was first establish in New Amsterdam, after many Fables fled the Homelands from the bloody Adversary, Mother Birdie was one of the first witches to step up and take leadership of the growing coven. Her great task was to help establish Fabletown and all of the massive spells needed to construct and keep it safe. In addition to helping to weave the spells of non-detection and deterrence, it was up to Birdie to help in the construction of the Woodland building. It was her idea to magically link larger spaces (such as Bluebeard's castle and the main office) to smaller ones through the use of the door frames.
 
-**First Appearance:** Batman #601 (5/1/2002)
+**First Appearance:** Fables #25 (7/1/2004)
 
-[Character Details](https://comicvine.gamespot.com/nicodemus/4005-10513/)
+[Character Details](https://comicvine.gamespot.com/mother-birdie/4005-66165/)
 
 <h2>What is this repository?</h2>
 DC Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different DC character each day. The repository picks a random character daily @ 5am UTC.
