@@ -4,16 +4,16 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/DC_Comics_logo.svg" alt="DC Logo" width="350" height="auto">
 </p>
 
-## Mother Birdie
+## Frank Sharp
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/1/15776/1622846-birdie.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/6/69462/4786575-batman%20-%20legends%20of%20the%20dark%20knight%20169%20%282003%29%20%28digital-empire%29%20015.jpg" width="600" height="auto"/>
 </p>
 
-When Fabletown was first establish in New Amsterdam, after many Fables fled the Homelands from the bloody Adversary, Mother Birdie was one of the first witches to step up and take leadership of the growing coven. Her great task was to help establish Fabletown and all of the massive spells needed to construct and keep it safe. In addition to helping to weave the spells of non-detection and deterrence, it was up to Birdie to help in the construction of the Woodland building. It was her idea to magically link larger spaces (such as Bluebeard's castle and the main office) to smaller ones through the use of the door frames.
+When Frank was born to his parents Emily and Jack it was obvious that he was special. He was born with a very disfigured face. Then later he developed a strange ability. If Frank shook hands with someone he could give them a command and they would obey without question. This power never worked on his parents.
 
-**First Appearance:** Fables #25 (7/1/2004)
+**First Appearance:** Batman: Legends of the Dark Knight #169 (9/1/2003)
 
-[Character Details](https://comicvine.gamespot.com/mother-birdie/4005-66165/)
+[Character Details](https://comicvine.gamespot.com/frank-sharp/4005-98843/)
 
 <h2>What is this repository?</h2>
 DC Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different DC character each day. The repository picks a random character daily @ 5am UTC.
