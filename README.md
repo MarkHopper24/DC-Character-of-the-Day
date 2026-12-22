@@ -4,16 +4,16 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/DC_Comics_logo.svg" alt="DC Logo" width="350" height="auto">
 </p>
 
-## Frank Sharp
+## Chuma
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/6/69462/4786575-batman%20-%20legends%20of%20the%20dark%20knight%20169%20%282003%29%20%28digital-empire%29%20015.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/1/15776/1898118-chuma.jpg" width="600" height="auto"/>
 </p>
 
-When Frank was born to his parents Emily and Jack it was obvious that he was special. He was born with a very disfigured face. Then later he developed a strange ability. If Frank shook hands with someone he could give them a command and they would obey without question. This power never worked on his parents.
+Chuma is a member of an unnamed pygmy tribe in West Africa. This tribe for generations was protected by a cat goddess. This goddess was at one time a mortal member of the tribe but upon being selected, underwent the transformation and became the tribe's protector. This continued for well over 300 years, but the goddess proved to be her own downfall. She was required to kill humans but as news of her powers reached the outside world few ventured to visit the tribe. Finally out of desperation Chuma, one of the head priests visited the civilized world and told leading archaeologists of the presence of this tribe and offering to lead them back.
 
-**First Appearance:** Batman: Legends of the Dark Knight #169 (9/1/2003)
+**First Appearance:** Wonder Woman #7 (8/31/1987)
 
-[Character Details](https://comicvine.gamespot.com/frank-sharp/4005-98843/)
+[Character Details](https://comicvine.gamespot.com/chuma/4005-43632/)
 
 <h2>What is this repository?</h2>
 DC Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different DC character each day. The repository picks a random character daily @ 5am UTC.
