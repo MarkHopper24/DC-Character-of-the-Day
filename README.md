@@ -4,16 +4,16 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/DC_Comics_logo.svg" alt="DC Logo" width="350" height="auto">
 </p>
 
-## Chuma
+## Parasite
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/1/15776/1898118-chuma.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/1/15776/9988428-parasite.jpg" width="600" height="auto"/>
 </p>
 
-Chuma is a member of an unnamed pygmy tribe in West Africa. This tribe for generations was protected by a cat goddess. This goddess was at one time a mortal member of the tribe but upon being selected, underwent the transformation and became the tribe's protector. This continued for well over 300 years, but the goddess proved to be her own downfall. She was required to kill humans but as news of her powers reached the outside world few ventured to visit the tribe. Finally out of desperation Chuma, one of the head priests visited the civilized world and told leading archaeologists of the presence of this tribe and offering to lead them back.
+This page is for the first, and current, Parasite. For the second Parasite from the New 52 see: Parasite (Allen) Rudy Jones was a worker for S. T. A. R. Labs who believed that the managers kept the paychecks in crates. After opening a crate, he was blasted by radiation which turned him into a purple skinned humanoid. Jones now had the ability to absorb the life energy of other people, leaving smouldering skeletons. This power was necessary for his survival as his own body is in a constant state of hunger for energy that it can't sustain on its own.
 
-**First Appearance:** Wonder Woman #7 (8/31/1987)
+**First Appearance:** Action Comics #340 (8/31/1966)
 
-[Character Details](https://comicvine.gamespot.com/chuma/4005-43632/)
+[Character Details](https://comicvine.gamespot.com/parasite/4005-4690/)
 
 <h2>What is this repository?</h2>
 DC Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different DC character each day. The repository picks a random character daily @ 5am UTC.
