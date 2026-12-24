@@ -4,16 +4,16 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/DC_Comics_logo.svg" alt="DC Logo" width="350" height="auto">
 </p>
 
-## Parasite
+## Doris Bailey
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/1/15776/9988428-parasite.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/1/15776/9988453-doris_bailey.jpg" width="600" height="auto"/>
 </p>
 
-This page is for the first, and current, Parasite. For the second Parasite from the New 52 see: Parasite (Allen) Rudy Jones was a worker for S. T. A. R. Labs who believed that the managers kept the paychecks in crates. After opening a crate, he was blasted by radiation which turned him into a purple skinned humanoid. Jones now had the ability to absorb the life energy of other people, leaving smouldering skeletons. This power was necessary for his survival as his own body is in a constant state of hunger for energy that it can't sustain on its own.
+Doris Bailey was the main female character in the first appearance of the Radio Squad. She was the daughter of the police commissioner and was caught speeding. Sandy Kean gave her a spanking. When she was later abducted by thePurple Tiger's gang, the Squad moved to rescue her.
 
-**First Appearance:** Action Comics #340 (8/31/1966)
+**First Appearance:** More Fun Comics #11 (7/1/1936)
 
-[Character Details](https://comicvine.gamespot.com/parasite/4005-4690/)
+[Character Details](https://comicvine.gamespot.com/doris-bailey/4005-63202/)
 
 <h2>What is this repository?</h2>
 DC Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different DC character each day. The repository picks a random character daily @ 5am UTC.
