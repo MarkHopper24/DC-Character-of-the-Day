@@ -4,16 +4,16 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/DC_Comics_logo.svg" alt="DC Logo" width="350" height="auto">
 </p>
 
-## Doris Bailey
+## Green Lantern of Sector 340
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/1/15776/9988453-doris_bailey.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/1/13181/477449-340.jpg" width="600" height="auto"/>
 </p>
 
-Doris Bailey was the main female character in the first appearance of the Radio Squad. She was the daughter of the police commissioner and was caught speeding. Sandy Kean gave her a spanking. When she was later abducted by thePurple Tiger's gang, the Squad moved to rescue her.
+During the Sinestro Corps War, Green Lantern of Sector 340 was killed when Superman Prime blasted off his right arm with a fierce attack of laser vision. In the same instant, Prime killed the Sinestro Corps Soldier of Sector 65 declaring that he would "take on" both Corps and anyone else who challenged the powerful maniac.
 
-**First Appearance:** More Fun Comics #11 (7/1/1936)
+**First Appearance:** Green Lantern #25 (1/1/2008)
 
-[Character Details](https://comicvine.gamespot.com/doris-bailey/4005-63202/)
+[Character Details](https://comicvine.gamespot.com/green-lantern-of-sector-340/4005-56694/)
 
 <h2>What is this repository?</h2>
 DC Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different DC character each day. The repository picks a random character daily @ 5am UTC.
