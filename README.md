@@ -4,16 +4,16 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/DC_Comics_logo.svg" alt="DC Logo" width="350" height="auto">
 </p>
 
-## Green Lantern of Sector 340
+## Psylosimon
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/1/13181/477449-340.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/11161/111612243/8824441-simonchoe.jpg" width="600" height="auto"/>
 </p>
 
-During the Sinestro Corps War, Green Lantern of Sector 340 was killed when Superman Prime blasted off his right arm with a fierce attack of laser vision. In the same instant, Prime killed the Sinestro Corps Soldier of Sector 65 declaring that he would "take on" both Corps and anyone else who challenged the powerful maniac.
+Simon Choe was a tech sergeant for the US Air Force when the volcano on Lazarus Island erupted, spreading metagene activating lazarus rain around the world. His metagene was activated turning him into human fungus with super-psychotropics that bring people's greatest fears to life. The former superior officer of Negative Man, General Blanche, brought the Doom Patrol in to deal with it, given their experience. He wanted Simon eliminated, but the Doom Patrol had a new mission to rescue misunderstood metahumans and train them to control their abilities.
 
-**First Appearance:** Green Lantern #25 (1/1/2008)
+**First Appearance:** Lazarus Planet: Dark Fate #1 (4/1/2023)
 
-[Character Details](https://comicvine.gamespot.com/green-lantern-of-sector-340/4005-56694/)
+[Character Details](https://comicvine.gamespot.com/psylosimon/4005-181710/)
 
 <h2>What is this repository?</h2>
 DC Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different DC character each day. The repository picks a random character daily @ 5am UTC.
